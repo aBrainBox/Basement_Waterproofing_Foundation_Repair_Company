@@ -61,9 +61,10 @@
           </ul>
           <div class="d-flex align-items-center gap-2">
             <button class="fg-rtl-btn" type="button" aria-label="Toggle RTL Layout">RTL</button>
-            <button class="fg-theme-btn" type="button"><i class="bi bi-moon-stars-fill"></i></button>
-            <button class="btn btn-fg-primary" data-bs-toggle="modal" data-bs-target="#freeInspectionModal">Free
-              Inspection</button>
+            <button class="fg-theme-btn" type="button" aria-label="Toggle Theme"><i class="bi bi-moon-stars-fill"></i></button>
+            <button class="btn btn-fg-primary" data-bs-toggle="modal" data-bs-target="#freeInspectionModal">
+              <i class="bi bi-clipboard-check-fill me-1"></i> Free Inspection
+            </button>
           </div>
         </div>
       </nav>
@@ -125,13 +126,11 @@
   </div>
 
   <!-- HERO -->
-  <section class="fg-section fg-bg-navy text-white text-center py-5">
+  <section class="fg-page-hero fg-hero-about text-center">
     <div class="container max-w-800">
-      <span class="fg-badge bg-warning text-dark border-0 mb-3"><i class="bi bi-building me-1"></i> COMPANY
-        PROFILE</span>
+      <span class="fg-badge bg-warning text-dark border-0 mb-3"><i class="bi bi-building me-1"></i> COMPANY PROFILE</span>
       <h1 class="display-4 text-white fw-bold mb-3">Protecting What Holds Your Home Together.</h1>
-      <p class="lead text-muted mb-0">Built on structural engineering discipline, zero-pressure inspections, and
-        long-term home security.</p>
+      <p class="lead text-light mb-0">Built on structural engineering discipline, zero-pressure inspections, and long-term home security.</p>
     </div>
   </section>
 
@@ -204,43 +203,46 @@
         <p class="text-muted">Experienced field personnel dedicated to protecting your property.</p>
       </div>
 
-      <div class="row g-4">
+      <div class="row g-4 align-items-stretch">
         <!-- Team 1 -->
         <div class="col-md-4">
-          <div class="fg-card text-center p-4">
-            <img src="assets/img/team/marcus.jpg" alt="Marcus Henderson"
-              class="rounded-circle mx-auto mb-3 object-fit-cover shadow-sm border border-2 border-warning"
-              style="width:110px; height:110px;">
-            <h5 class="fw-bold mb-1">Marcus</h5>
-            <span class="badge bg-warning text-dark mb-3">Senior Structural Assessor</span>
-            <p class="small text-muted">Specializes in foundation load analysis, carbon fiber wall stabilization, and
-              pressure diagnosis.</p>
+          <div class="fg-crew-card">
+            <img src="assets/img/team/marcus.jpg" alt="Marcus Henderson" class="fg-crew-avatar">
+            <h5 class="fw-bold mb-1">Marcus Henderson</h5>
+            <span class="badge bg-warning text-dark fg-crew-role">Senior Structural Assessor</span>
+            <p class="small text-muted fg-crew-bio">Specializes in foundation load analysis, carbon fiber wall stabilization, and hydraulic pressure diagnosis.</p>
+            <div class="fg-crew-footer">
+              <span class="badge bg-body-tertiary text-muted border"><i class="bi bi-patch-check-fill text-warning me-1"></i> OSHA-30 Certified</span>
+              <span class="badge bg-body-tertiary text-muted border"><i class="bi bi-clock-history me-1"></i> 14+ Yrs Exp</span>
+            </div>
           </div>
         </div>
 
         <!-- Team 2 -->
         <div class="col-md-4">
-          <div class="fg-card text-center p-4">
-            <img src="assets/img/team/claire.jpg" alt="Claire Sullivan"
-              class="rounded-circle mx-auto mb-3 object-fit-cover shadow-sm border border-2 border-warning"
-              style="width:110px; height:110px;">
+          <div class="fg-crew-card">
+            <img src="assets/img/team/claire.jpg" alt="Claire Sullivan" class="fg-crew-avatar">
             <h5 class="fw-bold mb-1">Claire Sullivan</h5>
-            <span class="badge bg-warning text-dark mb-3">Waterproofing Lead</span>
-            <p class="small text-muted">Expert in sub-slab interior French drain channel design and backup sump
-              stations.</p>
+            <span class="badge bg-warning text-dark fg-crew-role">Waterproofing Lead</span>
+            <p class="small text-muted fg-crew-bio">Expert in sub-slab interior French drain channel design, hydrostatic relief systems, and backup sump stations.</p>
+            <div class="fg-crew-footer">
+              <span class="badge bg-body-tertiary text-muted border"><i class="bi bi-patch-check-fill text-warning me-1"></i> Master Waterproofing</span>
+              <span class="badge bg-body-tertiary text-muted border"><i class="bi bi-clock-history me-1"></i> 11+ Yrs Exp</span>
+            </div>
           </div>
         </div>
 
         <!-- Team 3 -->
         <div class="col-md-4">
-          <div class="fg-card text-center p-4">
-            <img src="assets/img/team/david.jpg" alt="David Torres"
-              class="rounded-circle mx-auto mb-3 object-fit-cover shadow-sm border border-2 border-warning"
-              style="width:110px; height:110px;">
+          <div class="fg-crew-card">
+            <img src="assets/img/team/david.jpg" alt="David Torres" class="fg-crew-avatar">
             <h5 class="fw-bold mb-1">David Torres</h5>
-            <span class="badge bg-warning text-dark mb-3">Field Operations Manager</span>
-            <p class="small text-muted">Oversees jobsite safety standards, HEPA dust containment protocols, and quality
-              control.</p>
+            <span class="badge bg-warning text-dark fg-crew-role">Field Operations Manager</span>
+            <p class="small text-muted fg-crew-bio">Oversees jobsite safety standards, HEPA dust containment protocols, precision zip-leveling, and quality control.</p>
+            <div class="fg-crew-footer">
+              <span class="badge bg-body-tertiary text-muted border"><i class="bi bi-patch-check-fill text-warning me-1"></i> Structural Safety Lead</span>
+              <span class="badge bg-body-tertiary text-muted border"><i class="bi bi-clock-history me-1"></i> 16+ Yrs Exp</span>
+            </div>
           </div>
         </div>
       </div>

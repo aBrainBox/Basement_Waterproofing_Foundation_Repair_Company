@@ -54,8 +54,10 @@
           </ul>
           <div class="d-flex align-items-center gap-2">
             <button class="fg-rtl-btn" type="button" aria-label="Toggle RTL Layout">RTL</button>
-            <button class="fg-theme-btn" type="button"><i class="bi bi-moon-stars-fill"></i></button>
-            <button class="btn btn-fg-primary" data-bs-toggle="modal" data-bs-target="#freeInspectionModal">Free Inspection</button>
+            <button class="fg-theme-btn" type="button" aria-label="Toggle Theme"><i class="bi bi-moon-stars-fill"></i></button>
+            <button class="btn btn-fg-primary" data-bs-toggle="modal" data-bs-target="#freeInspectionModal">
+              <i class="bi bi-clipboard-check-fill me-1"></i> Free Inspection
+            </button>
           </div>
         </div>
       </nav>
@@ -110,192 +112,231 @@
   </div>
 
   <!-- HERO -->
-  <section class="fg-section fg-bg-navy text-white text-center py-5">
+  <section class="fg-page-hero fg-hero-contact text-center">
     <div class="container max-w-800">
       <span class="fg-badge bg-warning text-dark border-0 mb-3"><i class="bi bi-telephone-inbound-fill me-1"></i> GET IN TOUCH</span>
       <h1 class="display-4 text-white fw-bold mb-3">Schedule Your Free Structural Inspection</h1>
-      <p class="lead text-muted mb-0">Fill out the form below or call us directly. Our certified structural specialists respond within 2 business hours.</p>
+      <p class="lead text-light mb-0">Fill out the form below or call us directly. Our certified structural specialists respond within 2 business hours.</p>
     </div>
   </section>
 
   <!-- CONTACT & FORM SECTION -->
   <section class="fg-section" id="inspection-form">
     <div class="container">
-      <div class="row gy-4">
 
-        <!-- Left Details Column -->
-        <div class="col-lg-5">
-          <h3 class="fw-bold mb-4">Direct Contact Info</h3>
-
-          <!-- Direct Info Card -->
-          <div class="fg-card p-4 mb-4">
-            <div class="d-flex align-items-start gap-3 mb-4">
+      <!-- Quick Contact Info Cards (Uniform Heights) -->
+      <div class="row g-4 mb-5">
+        <!-- Phone Card -->
+        <div class="col-xl-3 col-md-6">
+          <div class="fg-card p-4 h-100 d-flex flex-column justify-content-between">
+            <div class="d-flex align-items-center gap-3 mb-3">
               <div class="fg-card-icon mb-0" style="width:44px; height:44px; font-size:1.2rem;"><i class="bi bi-telephone-fill"></i></div>
-              <div>
-                <h6 class="fw-bold mb-0">Emergency Phone Line</h6>
-                <a href="tel:8005554827" class="fs-5 text-warning fw-bold">(800) 555-GUARD</a>
-                <small class="d-block text-muted">24/7 Storm & Flood Response Line</small>
-              </div>
+              <h6 class="fw-bold mb-0">Emergency Phone</h6>
             </div>
-
-            <div class="d-flex align-items-start gap-3 mb-4">
-              <div class="fg-card-icon mb-0" style="width:44px; height:44px; font-size:1.2rem;"><i class="bi bi-envelope-fill"></i></div>
-              <div>
-                <h6 class="fw-bold mb-0">Email Inquiries</h6>
-                <a href="mailto:inspection@foundationguard.com" class="text-body fw-bold">inspection@foundationguard.com</a>
-                <small class="d-block text-muted">Send photos or inspector reports</small>
-              </div>
-            </div>
-
-            <div class="d-flex align-items-start gap-3 mb-4">
-              <div class="fg-card-icon mb-0" style="width:44px; height:44px; font-size:1.2rem;"><i class="bi bi-geo-alt-fill"></i></div>
-              <div>
-                <h6 class="fw-bold mb-0">Regional Service Area</h6>
-                <span class="text-body">Metro Headquarters & Tri-State Counties</span>
-                <small class="d-block text-muted">Rapid local dispatch units</small>
-              </div>
-            </div>
-
-            <div class="d-flex align-items-start gap-3 mb-4">
-              <div class="fg-card-icon mb-0" style="width:44px; height:44px; font-size:1.2rem;"><i class="bi bi-clock-fill"></i></div>
-              <div>
-                <h6 class="fw-bold mb-0">Inspection Hours</h6>
-                <span class="text-body">Monday - Saturday: 7:00 AM - 7:00 PM</span>
-                <small class="d-block text-muted">Sunday by emergency dispatch</small>
-              </div>
-            </div>
-
-            <hr class="my-3">
-
-            <!-- Social Icons Block -->
             <div>
-              <h6 class="fw-bold mb-2"><i class="bi bi-share-fill text-warning me-1"></i> Connect & Follow Us</h6>
-              <p class="small text-muted mb-3">Stay updated with our latest foundation repair projects, maintenance tips, and storm alerts.</p>
-              <div class="d-flex gap-2 flex-wrap">
-                <a href="#" class="fg-social-icon" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-                <a href="#" class="fg-social-icon" aria-label="Twitter X"><i class="bi bi-twitter-x"></i></a>
-                <a href="#" class="fg-social-icon" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-                <a href="#" class="fg-social-icon" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-                <a href="#" class="fg-social-icon" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
-              </div>
+              <a href="tel:8005554827" class="fs-5 text-warning fw-bold d-block mb-1">(800) 555-GUARD</a>
+              <small class="text-muted d-block">24/7 Storm & Flood Response Line</small>
             </div>
           </div>
+        </div>
 
-          <!-- Real Interactive Embedded Google Map -->
-          <div class="fg-card p-3 mb-4">
-            <div class="d-flex align-items-center justify-content-between mb-2">
-              <h6 class="fw-bold mb-0"><i class="bi bi-map-fill text-warning me-1"></i> Our Service Region Map</h6>
-              <span class="badge bg-success">50-Mile Coverage</span>
+        <!-- Email Card -->
+        <div class="col-xl-3 col-md-6">
+          <div class="fg-card p-4 h-100 d-flex flex-column justify-content-between">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="fg-card-icon mb-0" style="width:44px; height:44px; font-size:1.2rem;"><i class="bi bi-envelope-fill"></i></div>
+              <h6 class="fw-bold mb-0">Direct Email</h6>
             </div>
-            <div class="fg-map-wrapper rounded-3 mb-2">
-              <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.2543635164!2d-74.11976373946229!3d40.69766840633482!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" 
-                width="100%" 
-                height="260" 
-                style="border:0;" 
-                allowfullscreen="" 
-                loading="lazy" 
-                referrerpolicy="no-referrer-when-downgrade" 
-                title="FoundationGuard Service Area Google Map">
-              </iframe>
+            <div>
+              <a href="mailto:inspection@foundationguard.com" class="text-body fw-bold d-block mb-1 text-truncate">inspection@foundationguard.com</a>
+              <small class="text-muted d-block">Send photos & engineering reports</small>
             </div>
-            <small class="text-muted d-block text-center"><i class="bi bi-pin-map-fill text-warning me-1"></i> Interactive Map: Serving Metro & Surrounding Counties</small>
+          </div>
+        </div>
+
+        <!-- Region Card -->
+        <div class="col-xl-3 col-md-6">
+          <div class="fg-card p-4 h-100 d-flex flex-column justify-content-between">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="fg-card-icon mb-0" style="width:44px; height:44px; font-size:1.2rem;"><i class="bi bi-geo-alt-fill"></i></div>
+              <h6 class="fw-bold mb-0">Service Coverage</h6>
+            </div>
+            <div>
+              <span class="text-body fw-bold d-block mb-1">Metro & Tri-State Counties</span>
+              <small class="text-muted d-block">50-Mile Local Dispatch Radius</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hours Card -->
+        <div class="col-xl-3 col-md-6">
+          <div class="fg-card p-4 h-100 d-flex flex-column justify-content-between">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="fg-card-icon mb-0" style="width:44px; height:44px; font-size:1.2rem;"><i class="bi bi-clock-fill"></i></div>
+              <h6 class="fw-bold mb-0">Inspection Hours</h6>
+            </div>
+            <div>
+              <span class="text-body fw-bold d-block mb-1">Mon - Sat: 7am - 7pm</span>
+              <small class="text-muted d-block">Sunday emergency response</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Structured Form & Regional Map Section -->
+      <div class="row g-4 align-items-stretch">
+
+        <!-- Left Details & Map Column -->
+        <div class="col-lg-5 d-flex flex-column">
+          <h3 class="fw-bold mb-4 d-flex align-items-center gap-2">
+            <i class="bi bi-map-fill text-warning"></i> Service Region & Office
+          </h3>
+
+          <div class="fg-card p-4 h-100 d-flex flex-column justify-content-between shadow-sm">
+            <div>
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="fw-bold text-body"><i class="bi bi-pin-map-fill text-warning me-1"></i> Interactive Map</span>
+                <span class="badge bg-success">50-Mile Dispatch Radius</span>
+              </div>
+              <div class="fg-map-wrapper rounded-3 mb-3">
+                <iframe 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.2543635164!2d-74.11976373946229!3d40.69766840633482!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" 
+                  width="100%" 
+                  height="260" 
+                  style="border:0;" 
+                  allowfullscreen="" 
+                  loading="lazy" 
+                  referrerpolicy="no-referrer-when-downgrade" 
+                  title="FoundationGuard Service Area Google Map">
+                </iframe>
+              </div>
+
+              <!-- Service Commitments -->
+              <div class="bg-body-tertiary p-3 rounded-3 mb-3 border">
+                <h6 class="fw-bold mb-2 small text-uppercase tracking-wider"><i class="bi bi-shield-check text-warning me-1"></i> Our Dispatch Guarantee</h6>
+                <ul class="list-unstyled small text-muted mb-0">
+                  <li class="mb-1"><i class="bi bi-check2 text-warning me-2"></i>2-Hour emergency response for flooded basements</li>
+                  <li class="mb-1"><i class="bi bi-check2 text-warning me-2"></i>Licensed, insured, and certified technician on-site</li>
+                  <li><i class="bi bi-check2 text-warning me-2"></i>Written diagnostic estimate with zero obligation</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Social Connect Block -->
+            <div class="pt-3 border-top mt-3">
+              <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+                <span class="small fw-bold text-muted">Connect & Follow Us:</span>
+                <div class="d-flex gap-2">
+                  <a href="#" class="fg-social-icon" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                  <a href="#" class="fg-social-icon" aria-label="Twitter X"><i class="bi bi-twitter-x"></i></a>
+                  <a href="#" class="fg-social-icon" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                  <a href="#" class="fg-social-icon" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                  <a href="#" class="fg-social-icon" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
         <!-- Right Main Inspection Form Column -->
-        <div class="col-lg-7">
-          <div class="fg-card p-4 p-md-5 border-2 shadow-lg">
-            <div class="d-flex align-items-center gap-3 mb-4 border-bottom pb-3">
-              <div class="fg-logo-icon" style="width:42px; height:42px;"><i class="bi bi-clipboard-check-fill"></i></div>
-              <div>
-                <h4 class="fw-bold mb-0">Free On-Site Structural Inspection Form</h4>
-                <small class="text-muted">Zero Obligation • Certified Foundation Technician</small>
+        <div class="col-lg-7 d-flex flex-column">
+          <h3 class="fw-bold mb-4 d-flex align-items-center gap-2">
+            <i class="bi bi-clipboard-check-fill text-warning"></i> Request Free Inspection
+          </h3>
+
+          <div class="fg-card p-4 p-md-5 h-100 d-flex flex-column justify-content-between border-2 shadow-lg">
+            <div>
+              <div class="d-flex align-items-center gap-3 mb-4 border-bottom pb-3">
+                <div class="fg-logo-icon" style="width:42px; height:42px;"><i class="bi bi-clipboard-check-fill"></i></div>
+                <div>
+                  <h5 class="fw-bold mb-0">Free On-Site Structural Inspection Form</h5>
+                  <small class="text-muted">Zero Obligation • Certified Foundation Technician</small>
+                </div>
               </div>
+
+              <form class="fg-inspection-form needs-validation" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="fg-form-label">Full Name *</label>
+                    <input type="text" class="form-control fg-form-control" required placeholder="John Doe">
+                    <div class="invalid-feedback">Please enter full name.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="fg-form-label">Phone Number *</label>
+                    <input type="tel" class="form-control fg-form-control" required placeholder="(555) 000-0000">
+                    <div class="invalid-feedback">Please enter phone number.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="fg-form-label">Email Address *</label>
+                    <input type="email" class="form-control fg-form-control" required placeholder="john@example.com">
+                    <div class="invalid-feedback">Please enter valid email.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="fg-form-label">ZIP / Postal Code *</label>
+                    <input type="text" class="form-control fg-form-control" required placeholder="12345">
+                    <div class="invalid-feedback">Please enter ZIP code.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="fg-form-label">Property Address *</label>
+                    <input type="text" class="form-control fg-form-control" required placeholder="123 Maple Street">
+                    <div class="invalid-feedback">Please enter property address.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="fg-form-label">Problem Type *</label>
+                    <select class="form-select fg-form-control" required>
+                      <option value="" selected disabled>Select primary concern...</option>
+                      <option value="crack">Foundation Crack</option>
+                      <option value="leak">Basement Water Leak</option>
+                      <option value="standing">Standing Water</option>
+                      <option value="damp">Damp Basement / Mold</option>
+                      <option value="sump">Sump Pump Issue</option>
+                      <option value="bowing">Bowing / Cracking Wall</option>
+                      <option value="waterproofing">Complete Waterproofing</option>
+                      <option value="other">Other Concern</option>
+                    </select>
+                    <div class="invalid-feedback">Please select issue category.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="fg-form-label">Basement Status</label>
+                    <select class="form-select fg-form-control">
+                      <option value="unfinished">Unfinished Basement</option>
+                      <option value="finished">Partially / Fully Finished</option>
+                      <option value="crawlspace">Crawlspace</option>
+                      <option value="slab">Slab Foundation</option>
+                    </select>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="fg-form-label">Preferred Date</label>
+                    <input type="date" class="form-control fg-form-control">
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="fg-form-label">Preferred Time Window</label>
+                    <select class="form-select fg-form-control">
+                      <option value="morning">Morning (8:00 AM - 12:00 PM)</option>
+                      <option value="afternoon">Afternoon (12:00 PM - 4:00 PM)</option>
+                      <option value="evening">Late Afternoon (4:00 PM - 6:30 PM)</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="fg-form-label">Message / Additional Details</label>
+                    <textarea class="form-control fg-form-control" rows="3" placeholder="Describe symptoms, leaks during storms, or crack locations..."></textarea>
+                  </div>
+                </div>
+
+                <button type="submit" class="btn btn-fg-primary btn-lg w-100 mt-4">
+                  <i class="bi bi-send-fill me-1"></i> Request Free Inspection
+                </button>
+              </form>
             </div>
-
-            <form class="fg-inspection-form needs-validation" novalidate>
-              <div class="row g-3">
-                <div class="col-md-6">
-                  <label class="fg-form-label">Full Name *</label>
-                  <input type="text" class="form-control fg-form-control" required placeholder="John Doe">
-                  <div class="invalid-feedback">Please enter full name.</div>
-                </div>
-
-                <div class="col-md-6">
-                  <label class="fg-form-label">Phone Number *</label>
-                  <input type="tel" class="form-control fg-form-control" required placeholder="(555) 000-0000">
-                  <div class="invalid-feedback">Please enter phone number.</div>
-                </div>
-
-                <div class="col-md-6">
-                  <label class="fg-form-label">Email Address *</label>
-                  <input type="email" class="form-control fg-form-control" required placeholder="john@example.com">
-                  <div class="invalid-feedback">Please enter valid email.</div>
-                </div>
-
-                <div class="col-md-6">
-                  <label class="fg-form-label">ZIP / Postal Code *</label>
-                  <input type="text" class="form-control fg-form-control" required placeholder="12345">
-                  <div class="invalid-feedback">Please enter ZIP code.</div>
-                </div>
-
-                <div class="col-12">
-                  <label class="fg-form-label">Property Address *</label>
-                  <input type="text" class="form-control fg-form-control" required placeholder="123 Maple Street">
-                  <div class="invalid-feedback">Please enter property address.</div>
-                </div>
-
-                <div class="col-md-6">
-                  <label class="fg-form-label">Problem Type *</label>
-                  <select class="form-select fg-form-control" required>
-                    <option value="" selected disabled>Select primary concern...</option>
-                    <option value="crack">Foundation Crack</option>
-                    <option value="leak">Basement Water Leak</option>
-                    <option value="standing">Standing Water</option>
-                    <option value="damp">Damp Basement / Mold</option>
-                    <option value="sump">Sump Pump Issue</option>
-                    <option value="bowing">Bowing / Cracking Wall</option>
-                    <option value="waterproofing">Complete Waterproofing</option>
-                    <option value="other">Other Concern</option>
-                  </select>
-                  <div class="invalid-feedback">Please select issue category.</div>
-                </div>
-
-                <div class="col-md-6">
-                  <label class="fg-form-label">Basement Status</label>
-                  <select class="form-select fg-form-control">
-                    <option value="unfinished">Unfinished Basement</option>
-                    <option value="finished">Partially / Fully Finished</option>
-                    <option value="crawlspace">Crawlspace</option>
-                    <option value="slab">Slab Foundation</option>
-                  </select>
-                </div>
-
-                <div class="col-md-6">
-                  <label class="fg-form-label">Preferred Date</label>
-                  <input type="date" class="form-control fg-form-control">
-                </div>
-
-                <div class="col-md-6">
-                  <label class="fg-form-label">Preferred Time Window</label>
-                  <select class="form-select fg-form-control">
-                    <option value="morning">Morning (8:00 AM - 12:00 PM)</option>
-                    <option value="afternoon">Afternoon (12:00 PM - 4:00 PM)</option>
-                    <option value="evening">Late Afternoon (4:00 PM - 6:30 PM)</option>
-                  </select>
-                </div>
-
-                <div class="col-12">
-                  <label class="fg-form-label">Message / Additional Details</label>
-                  <textarea class="form-control fg-form-control" rows="3" placeholder="Describe symptoms, leaks during storms, or crack locations..."></textarea>
-                </div>
-              </div>
-
-              <button type="submit" class="btn btn-fg-primary btn-lg w-100 mt-4">
-                <i class="bi bi-send-fill me-1"></i> Request Free Inspection
-              </button>
-            </form>
           </div>
         </div>
 
