@@ -46,10 +46,10 @@
                 <li><a class="dropdown-item fg-dropdown-item" href="home-2.html">Home 2 - Technical Edition</a></li>
               </ul>
             </li>
+            <li class="nav-item"><a class="nav-link fg-nav-link" href="about.html">About</a></li>
             <li class="nav-item"><a class="nav-link fg-nav-link" href="services.html">Services</a></li>
             <li class="nav-item"><a class="nav-link fg-nav-link" href="before-after.html">Before & After</a></li>
             <li class="nav-item"><a class="nav-link fg-nav-link" href="pricing.html">Pricing Guide</a></li>
-            <li class="nav-item"><a class="nav-link fg-nav-link" href="about.html">About</a></li>
             <li class="nav-item"><a class="nav-link fg-nav-link active" href="contact.html">Contact</a></li>
           </ul>
           <div class="d-flex align-items-center gap-2">
@@ -67,7 +67,13 @@
   <!-- Mobile Offcanvas -->
   <div class="offcanvas offcanvas-end fg-offcanvas" tabindex="-1" id="fgMobileNav">
     <div class="offcanvas-header border-bottom">
-      <a href="index.html" class="fg-logo-brand fs-5 text-decoration-none"><div class="fg-logo-icon" style="width:34px; height:34px;"><i class="bi bi-shield-lock-fill"></i></div><span>Foundation<span class="text-warning">Guard</span></span></a>
+      <a href="index.html" class="fg-logo-brand fs-5 text-decoration-none">
+        <div class="fg-logo-icon" style="width:34px; height:34px;"><i class="bi bi-shield-lock-fill"></i></div>
+        <div>
+          <span>Foundation<span class="text-warning">Guard</span></span>
+          <span class="d-block text-muted fw-normal" style="font-size: 0.62rem; letter-spacing: 0.05em; margin-top: -3px;">STRUCTURAL PROTECTION</span>
+        </div>
+      </a>
       <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"></button>
     </div>
     <div class="offcanvas-body d-flex flex-column justify-content-between">
@@ -89,10 +95,10 @@
           </div>
         </div>
 
-        <a class="fg-mobile-nav-link mt-2" href="services.html" data-bs-dismiss="offcanvas">Services</a>
+        <a class="fg-mobile-nav-link mt-2" href="about.html" data-bs-dismiss="offcanvas">About Us</a>
+        <a class="fg-mobile-nav-link" href="services.html" data-bs-dismiss="offcanvas">Services</a>
         <a class="fg-mobile-nav-link" href="before-after.html" data-bs-dismiss="offcanvas">Before & After</a>
         <a class="fg-mobile-nav-link" href="pricing.html" data-bs-dismiss="offcanvas">Pricing Guide</a>
-        <a class="fg-mobile-nav-link" href="about.html" data-bs-dismiss="offcanvas">About Us</a>
         <a class="fg-mobile-nav-link active" href="contact.html" data-bs-dismiss="offcanvas">Contact Us</a>
       </div>
 
@@ -192,38 +198,36 @@
             <i class="bi bi-map-fill text-warning"></i> Service Region & Office
           </h3>
 
-          <div class="fg-card p-4 h-100 d-flex flex-column justify-content-between shadow-sm">
-            <div>
-              <div class="d-flex align-items-center justify-content-between mb-3">
-                <span class="fw-bold text-body"><i class="bi bi-pin-map-fill text-warning me-1"></i> Interactive Map</span>
-                <span class="badge bg-success">50-Mile Dispatch Radius</span>
-              </div>
-              <div class="fg-map-wrapper rounded-3 mb-3">
-                <iframe 
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.2543635164!2d-74.11976373946229!3d40.69766840633482!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" 
-                  width="100%" 
-                  height="260" 
-                  style="border:0;" 
-                  allowfullscreen="" 
-                  loading="lazy" 
-                  referrerpolicy="no-referrer-when-downgrade" 
-                  title="FoundationGuard Service Area Google Map">
-                </iframe>
-              </div>
+          <div class="fg-card p-4 h-100 d-flex flex-column shadow-sm fg-contact-map-card">
+            <div class="d-flex align-items-center justify-content-between mb-3">
+              <span class="fw-bold text-body"><i class="bi bi-pin-map-fill text-warning me-1"></i> Interactive Map</span>
+              <span class="badge bg-success">50-Mile Dispatch Radius</span>
+            </div>
+            <div class="fg-map-wrapper rounded-3 mb-3 flex-grow-1">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.2543635164!2d-74.11976373946229!3d40.69766840633482!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" 
+                width="100%" 
+                height="100%" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade" 
+                title="FoundationGuard Service Area Google Map">
+              </iframe>
+            </div>
 
-              <!-- Service Commitments -->
-              <div class="bg-body-tertiary p-3 rounded-3 mb-3 border">
-                <h6 class="fw-bold mb-2 small text-uppercase tracking-wider"><i class="bi bi-shield-check text-warning me-1"></i> Our Dispatch Guarantee</h6>
-                <ul class="list-unstyled small text-muted mb-0">
-                  <li class="mb-1"><i class="bi bi-check2 text-warning me-2"></i>2-Hour emergency response for flooded basements</li>
-                  <li class="mb-1"><i class="bi bi-check2 text-warning me-2"></i>Licensed, insured, and certified technician on-site</li>
-                  <li><i class="bi bi-check2 text-warning me-2"></i>Written diagnostic estimate with zero obligation</li>
-                </ul>
-              </div>
+            <!-- Service Commitments -->
+            <div class="bg-body-tertiary p-3 rounded-3 mb-3 border">
+              <h6 class="fw-bold mb-2 small text-uppercase tracking-wider"><i class="bi bi-shield-check text-warning me-1"></i> Our Dispatch Guarantee</h6>
+              <ul class="list-unstyled small text-muted mb-0">
+                <li class="mb-1"><i class="bi bi-check2 text-warning me-2"></i>2-Hour emergency response for flooded basements</li>
+                <li class="mb-1"><i class="bi bi-check2 text-warning me-2"></i>Licensed, insured, and certified technician on-site</li>
+                <li><i class="bi bi-check2 text-warning me-2"></i>Written diagnostic estimate with zero obligation</li>
+              </ul>
             </div>
 
             <!-- Social Connect Block -->
-            <div class="pt-3 border-top mt-3">
+            <div class="pt-3 border-top mt-auto">
               <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
                 <span class="small fw-bold text-muted">Connect & Follow Us:</span>
                 <div class="d-flex gap-2">
@@ -353,7 +357,10 @@
             <div class="fg-logo-icon">
               <i class="bi bi-shield-lock-fill"></i>
             </div>
-            <span>Foundation<span class="text-warning">Guard</span></span>
+            <div>
+              <span>Foundation<span class="text-warning">Guard</span></span>
+              <span class="d-block text-muted fw-normal" style="font-size: 0.68rem; letter-spacing: 0.05em; margin-top: -3px;">STRUCTURAL PROTECTION</span>
+            </div>
           </a>
           <p class="small text-muted mb-3">
             Dedicated structural protection and basement waterproofing contractor serving residential and commercial properties with engineer-backed solutions.

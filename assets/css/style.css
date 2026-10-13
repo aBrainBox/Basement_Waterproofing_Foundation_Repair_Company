@@ -1412,6 +1412,63 @@ html:not([data-bs-theme="dark"]) .fg-hero-badge,
   }
 }
 
+/* Home 2 Hero Buttons Mobile Alignment */
+@media (max-width: 767.98px) {
+  .fg-hero-home2-btns,
+  .fg-hero-home2 .d-flex.flex-wrap.gap-3 {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+  }
+  .fg-hero-home2-btns .btn,
+  .fg-hero-home2 .d-flex.flex-wrap.gap-3 .btn {
+    width: 100% !important;
+    display: inline-flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+  }
+}
+
+/* About Page Expert Crew Grid: 2 in row 1, 3rd card centered in tablet view */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .fg-crew-row {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+  }
+  .fg-crew-row > .fg-crew-col {
+    flex: 0 0 50% !important;
+    max-width: 50% !important;
+  }
+}
+
+/* Contact Page Map Alignment in Web View */
+@media (min-width: 992px) {
+  .fg-contact-map-card {
+    height: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+  .fg-contact-map-card .fg-map-wrapper {
+    flex: 1 1 auto !important;
+    display: flex !important;
+    min-height: 380px !important;
+  }
+  .fg-contact-map-card .fg-map-wrapper iframe {
+    flex: 1 1 auto !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 380px !important;
+  }
+}
+
+/* Dark mode sub text contrast */
+[data-bs-theme="dark"] .fg-logo-brand .text-muted,
+.fg-footer[data-bs-theme="dark"] .fg-logo-brand .text-muted {
+  color: #94A3B8 !important;
+}
+
 /* --------------------------------------------------------------------------
    10. Right-To-Left (RTL) Layout System
    -------------------------------------------------------------------------- */
